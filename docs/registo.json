@@ -1,5 +1,14 @@
 [
   {
+    "id": 365,
+    "tipo": "amor",
+    "texto": "Último dia do ano. Obrigado por mais um ano ao meu lado. Vamos a mais um. 🥂💞",
+    "quando": "2026-12-31T19:18:42+00:00",
+    "data": "2026-12-31",
+    "hora": "19:18",
+    "extra": false
+  },
+  {
     "id": 360,
     "tipo": "picante",
     "texto": "Estou a olhar para o relógio a pensar em quanto falta para te tocar. ⏰🔥",
